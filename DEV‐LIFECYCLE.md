@@ -16,13 +16,9 @@ Bron: https://www.nngroup.com/articles/confirmation-dialog/#:~:text=Ultimately%2
 
 1. 
 
-<img width="440" alt="image" src="https://github.com/modous/lets-jam-webapplicatie/assets/112856021/cab93fb3-4b76-4156-b931-830220fc2777">
 
 2. 
 
-<img width="439" alt="image" src="https://github.com/modous/lets-jam-webapplicatie/assets/112856021/3efb00b6-bb53-4c75-9591-e4e8332fb793">
-
-<img width="433" alt="image" src="https://github.com/modous/lets-jam-webapplicatie/assets/112856021/f752c7d5-dc7b-4a1f-a3e7-8996e4435fbd">
 
 
 
