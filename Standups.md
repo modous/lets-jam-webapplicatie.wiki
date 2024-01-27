@@ -10,6 +10,7 @@ bereid voor de code/design review maak instructie in de taak van de protestbord 
 
 
 ## 15-01
+We hebben een argumentatie schema gemaakt en moesten samen een checkpoint grip op het project doen met een leraar. David heeft gewerkt aan de 3 rollen optimaliseren taak in het projectboard. Mohamed heeft aan zijn checkpoints gewerkt voor zijn assesment herkansing en mokhtar heeft de repository gecloned op zijn repo gezet zodat wij de projectboard konden overnemen van het vorige project. Ook heeft David een pull request gedaan waarop Mokhtar een user test op heeft gedaan.
 
 ## 17-01
 
