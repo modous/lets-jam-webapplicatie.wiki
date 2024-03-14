@@ -77,3 +77,4 @@ Om met javascript fouten snel te vinden, gebruiken we ESLint. Deze extentie geef
 ### Gitmoji
 
 Wij hebben besproken om vanaf volgende sprint te werken met Gitmoji. Dit houd in dat we bij elke commit een emoji die beheerd wordt door github gebruiken om zo een betere structuur krijgen van wat er gebeurd is in deze commit
+
